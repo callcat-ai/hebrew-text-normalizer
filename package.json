@@ -10,7 +10,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Vocadesk/hebrew-text-normalizer.git"
+    "url": "git+https://github.com/callcat-ai/hebrew-text-normalizer.git"
   },
   "scripts": {
     "build": "tsc",

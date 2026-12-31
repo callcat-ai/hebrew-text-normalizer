@@ -6,6 +6,8 @@
     "declaration": true,
     "outDir": "dist",
     "rootDir": "src",
+    "ignoreDeprecations": "6.0",
+    "types": ["node", "jest"],
     "strict": true,
     "esModuleInterop": true,
     "skipLibCheck": true,
